@@ -1,0 +1,1 @@
+{"domain_spec":{"domain":"mathematical_integer"},"spec":["mul",["add","x",2],["sub","x",2]],"candidate":["mul",["sub",["pow","x",2],4],["sub",1,["mul","x",["sub","x",1]]]]}
